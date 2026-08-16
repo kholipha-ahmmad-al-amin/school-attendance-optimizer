@@ -1,0 +1,17 @@
+{
+  "number": 418,
+  "name": "school-attendance-optimizer",
+  "title": "School Attendance Optimizer",
+  "niche": "attendance pattern support planning",
+  "target_user": "education coordinators",
+  "primary_skill": "Pandas analytics",
+  "secondary_skills": "Optimizer, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "choose a better allocation or sequence under constraints for attendance pattern support planning.",
+  "input_data": "items, costs, and constraints",
+  "expected_output": "recommended allocation and tradeoffs",
+  "uniqueness": "Domain school-attendance addresses attendance pattern support planning; workflow optimizer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 42,
+  "workflow_index": 8
+}
